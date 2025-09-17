@@ -12,7 +12,7 @@ Power supply (5V DC)
 🖥️ Software Requirements
 Keil µVision IDE (for C/Assembly coding)
 
-##Program Description
+Program Description
 The LCD is connected in 8-bit or 4-bit mode.
 Commands (like clear screen, cursor set, etc.) and data (characters to display) are sent to the LCD through data pins.
 RS (Register Select), RW (Read/Write), and EN (Enable) pins are used to control the LCD.
